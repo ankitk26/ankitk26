@@ -2,10 +2,7 @@
 
 # Ankit Kumar
 
-[![GitHub](https://img.shields.io/badge/GitHub-ankitk26-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ankitk26)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankitk26-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitk26)
-[![X](https://img.shields.io/badge/X-akcejia-000000?style=flat-square&logo=X&logoColor=white)](https://x.com/akcejia)
-[![Email](https://img.shields.io/badge/Email-akcejia@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akcejia@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ankitk26-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ankitk26) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-ankitk26-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitk26) &nbsp; [![X](https://img.shields.io/badge/-akcejia-000000?style=flat-square&logo=X&logoColor=white)](https://x.com/akcejia) &nbsp; [![Email](https://img.shields.io/badge/Email-akcejia@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akcejia@gmail.com)
 
 </div>
 
