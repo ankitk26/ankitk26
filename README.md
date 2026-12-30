@@ -17,7 +17,7 @@ Most of what I build runs live in production. Every project below has a working 
 
 ### [epilog](https://github.com/ankitk26/epilog) · [live](https://epilog.vercel.app)
 Open-source media tracker — movies, TV, anime, books and manga in one place. Status-based logging, a personal media shelf, reading progress, and a movie calendar. Monorepo with a realtime backend.
-`TanStack Start` `Convex` `Better Auth` `Tailwind v4`
+`TanStack Start` `Convex` `Better Auth` `ui-sdk`
 
 ### [iledge](https://github.com/ankitk26/iledge) · [live](https://iledge.vercel.app)
 Financial ledger for expenses and income with analytics dashboards.
@@ -33,7 +33,7 @@ Spotify playlist management that removes the friction the official app ignores �
 
 ### [thinker](https://github.com/ankitk26/thinker) · [live](https://thinker.antr.workers.dev)
 Daily puzzle log — a fresh puzzle every day, with your solves tracked over time.
-`React 19` `Hono` `Cloudflare Workers` `Tailwind v4`
+`React 19` `Hono` `Cloudflare Workers` `ui-sdk` `shadcn`
 
 ### [tancode](https://github.com/ankitk26/tancode) · [live](https://tancode.vercel.app)
 Online code editor — write and run code in the browser across multiple languages and runtimes.
