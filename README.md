@@ -1,52 +1,60 @@
 <div align="center">
 
-# Hello, I'm Ankit
+# Ankit Kumar
 
-**Full-stack developer working on web applications. Building things that solve problems and exploring new technologies along the way.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ankitk26)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/ankit_k6)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitk26)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akcejia@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ankitk26-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ankitk26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankitk26-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitk26)
+[![X](https://img.shields.io/badge/X-akcejia-000000?style=flat-square&logo=X&logoColor=white)](https://x.com/akcejia)
+[![Email](https://img.shields.io/badge/Email-akcejia@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akcejia@gmail.com)
 
 </div>
 
-## Tech Stack
+> Ship first, polish second — but write the tests either way.
 
-**Languages:**
+Most of what I build runs live in production. Every project below has a working demo.
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+## Featured work
 
-**Frameworks & Libraries:**
+### [epilog](https://github.com/ankitk26/epilog) · [live](https://epilog.vercel.app)
+Open-source media tracker — movies, TV, anime, books and manga in one place. Status-based logging, a personal media shelf, reading progress, and a movie calendar. Monorepo with a realtime backend.
+`TanStack Start` `Convex` `Better Auth` `Tailwind v4`
 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TanStack Start](https://img.shields.io/badge/TanStack%20Start-FF4154?style=for-the-badge&logo=tanstack&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+### [iledge](https://github.com/ankitk26/iledge) · [live](https://iledge.vercel.app)
+Financial ledger for expenses and income with analytics dashboards.
+`TanStack Start` `Drizzle` `Neon` `Recharts`
 
-**Styling & UI:**
+### [baychat](https://github.com/ankitk26/baychat) · [live](https://baychat.app)
+AI chat supporting multiple providers with realtime messaging.
+`TanStack Start` `Convex` `Vercel AI SDK v5` `Better Auth`
 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![ShadCN](https://img.shields.io/badge/ShadCN-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+### [betterlist](https://github.com/ankitk26/betterlist) · [live](https://betterlist.antr.workers.dev)
+Spotify playlist management that removes the friction the official app ignores — bulk organize, sort, and curate.
+`TanStack Start` `Drizzle` `Cloudflare D1` `Better Auth`
 
-**Backend & Database:**
+### [thinker](https://github.com/ankitk26/thinker) · [live](https://thinker.antr.workers.dev)
+Daily puzzle log — a fresh puzzle every day, with your solves tracked over time.
+`React 19` `Hono` `Cloudflare Workers` `Tailwind v4`
 
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Convex](https://img.shields.io/badge/Convex-000000?style=for-the-badge&logo=convex&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge&logo=better-auth&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-%23000000?style=for-the-badge&logo=drizzle&logoColor=C5F74F)
+### [tancode](https://github.com/ankitk26/tancode) · [live](https://tancode.vercel.app)
+Online code editor — write and run code in the browser across multiple languages and runtimes.
+`TanStack Start` `Judge0/JDoodle` `Zustand`
 
-**Deployment & Tools:**
+### [next-spotify-pages-router](https://github.com/ankitk26/next-spotify-pages-router) · [live](https://next-spotify-pages-router.vercel.app)
+Spotify client on the Pages Router — 37★, 18 forks, kept as a reference for developers migrating to App Router ([v2 here](https://github.com/ankitk26/next-spotify-app-router)).
+`Next.js` `NextAuth` `Tailwind`
 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+## What I reach for
 
-## Featured Projects
+| | |
+|---|---|
+| **Daily** | TypeScript · React · Next.js · TanStack (Start / Router / Query) · Tailwind CSS |
+| **Backend & data** | Convex · PostgreSQL · Drizzle · Supabase · Better Auth |
+| **Also fluent** | Python · C++ · Django |
+| **Tooling** | Vercel · Cloudflare · pnpm · Oxlint / Ultracite · GitHub Actions |
 
-- **os-chat** - AI chatbot supporting multiple providers with real-time messaging. Built with **TanStack Start**, **Convex**, and **Vercel AI SDK**. | [Repo](https://github.com/ankitk26/os-chat) | [Demo](https://oschat.app)
+<div align="center">
 
-- **betterlist** - Spotify playlist management tool for organizing and sorting music. Built with **TanStack Start**, **TanStack Router**, **Drizzle ORM**, **Neon Postgres**, **Better Auth**, and **ShadCN UI**. | [Repo](https://github.com/ankitk26/betterlist) | [Demo](https://betterlist.netlify.app)
-
-- **next-spotify-app-router** - Enhanced Spotify clone with modern UI for browsing content. Built with **Next.js**, **React**, **TailwindCSS**, and **Better Auth**. | [Repo](https://github.com/ankitk26/next-spotify-v2) | [Demo](https://next-spotify-smoky-v2.vercel.app)
-
-- **epilog** - Platform to track shows and books in one place using TMDB and Jikan APIs. Built with **TanStack Start**, **Convex**, **TypeScript**, **ShadCN UI**, and **Better Auth**. | [Repo](https://github.com/ankitk26/epilog) | [Demo](https://epilog.vercel.app)
-
-- **iledge** - Financial ledger application for managing expenses and income with analytics. Built with **TanStack ecosystem**, **React**, and **TypeScript**. | [Repo](https://github.com/ankitk26/iledge-tanstack) | [Demo](https://iledge.vercel.app)
-
-</div>
-
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+<img src="https://github-readme-stats.vercel.app/api?username=ankitk26&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="GitHub stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitk26&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" width="40%" />
 
 </div>
