@@ -54,7 +54,7 @@ Spotify client on the Pages Router — 37★, 18 forks, kept as a reference for 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ankitk26&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="GitHub stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitk26&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" width="40%" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=ankitk26&show_icons=true&hide_border=true&count_private=true&bg_color=00000000" alt="GitHub stats" width="48%" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=ankitk26&layout=compact&hide_border=true&bg_color=00000000&langs_count=6" alt="Top languages" width="40%" />
 
 </div>
